@@ -19,7 +19,7 @@ L'interfaccia è organizzata in tre schede principali (**Nomi**, **Personaggi**,
   - **Verosimili:** generazione statistica tramite catene di Markov di ordine 2 (più creativo) o 3 (più fedele), addestrate in tempo reale sul corpus della lingua selezionata con validazione fonotattica dedicata.
   - **High Fantasy:** generazione fonotattica dedicata per 8 razze/archetipi, con supporto alla **fonetica personalizzata** (attacchi, vocali e code separati da punto e virgola), cognome coerente ed epiteti/casati opzionali.
   - **Fantascienza:** generazione per umani futuristici/coloniali e 6 archetipi alieni (inclusi sintetici/IA con nomenclatura alfanumerica).
-- **Tipologie supportate:** maschile, femminile e località. Per le località sono inclusi i sottotipi geografici tradizionali (città, cittadine, villaggi, fiumi, laghi, montagne, foreste, regioni/valli, isole/baie), i sottotipi sci-fi (pianeti, sistemi stellari, stazioni orbitali, colonie, nebulose, settori spaziali) e la generazione di **strutture e interni** (vie, piazze, viali, strade, quartieri, edifici, piani, stanze, mobili, contenitori, scomparti e veicoli).
+- **Tipologie supportate:** maschile, femminile e località. Per le località sono inclusi i sottotipi geografici tradizionali (città, cittadine, villaggi, fiumi, laghi, montagne, foreste, regioni/valli, isole/baie), i continenti e i paesi, i sottotipi sci-fi (pianeti, sistemi stellari, stazioni orbitali, colonie, nebulose, settori spaziali) e la generazione di **strutture e interni** (vie, piazze, viali, strade, quartieri, edifici, piani, stanze, mobili, contenitori, scomparti e veicoli).
 - **Controlli e gestione risultati:** quantità selezionabile (5, 10, 20 o 50 risultati), lunghezza (breve, media, lunga), inclusione opzionale di cognome ed epiteto, anti-duplicato sul batch.
 - **Preferiti:** copia rapida al clic su un singolo nome, copia dell'intero blocco, salvataggio persistente in `localStorage` con esportazione in `.txt` e `.csv`.
 - **Scorciatoie da tastiera:** `Spazio` o `Invio` per generare un nuovo batch nella scheda Nomi.
@@ -57,7 +57,7 @@ Ogni lingua dispone di corpus dedicati per nomi maschili, nomi femminili, cognom
 
 ## Utilizzo
 
-1. Scarica il file `officina_dei_nomi.html`.
+1. Scarica il file `index.html`.
 2. Aprilo con qualsiasi browser moderno.
 3. Scegli la scheda (**Nomi**, **Personaggi** o **Luoghi**), imposta i parametri e inizia a generare o organizzare il tuo mondo.
 

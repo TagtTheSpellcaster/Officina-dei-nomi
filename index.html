@@ -1790,6 +1790,7 @@
       let attempts = 0;
       while (set.size < state.count && attempts < maxAttempts) {
         attempts++;
+        lastGeo = "";
         const item = generateOne();
         if (item) { set.add(item); state.geoOf.set(item, lastGeo); }
       }
